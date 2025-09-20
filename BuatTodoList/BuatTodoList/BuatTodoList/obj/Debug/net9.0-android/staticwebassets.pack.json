@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\materi kuliah\\MobileMaui\\BuatTodoList\\BuatTodoList\\BuatTodoList\\obj\\Debug\\net9.0-android\\scopedcss\\bundle\\BuatTodoList.styles.css",
+      "PackagePath": "staticwebassets\\BuatTodoList.styles.css"
+    },
+    {
+      "Id": "D:\\materi kuliah\\MobileMaui\\BuatTodoList\\BuatTodoList\\BuatTodoList\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "D:\\materi kuliah\\MobileMaui\\BuatTodoList\\BuatTodoList\\BuatTodoList\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.BuatTodoList.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.BuatTodoList.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.build.BuatTodoList.props",
+      "PackagePath": "build\\BuatTodoList.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildMultiTargeting.BuatTodoList.props",
+      "PackagePath": "buildMultiTargeting\\BuatTodoList.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildTransitive.BuatTodoList.props",
+      "PackagePath": "buildTransitive\\BuatTodoList.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,61 @@
+@page "/calculator"
+
+<label>Angka 1</label>
+<input type="number" @bind="number1">
+
+<label>Angka 2</label>
+<input type="number" @bind="number2">
+
+<label>Operator</label>
+<select @bind="op">
+    <option value="+">+</option>
+    <option value="-">-</option>
+    <option value="*">*</option>
+    <option value="/">/</option>
+</select>
+<br />
+
+<button class="btn btn-primary" @onclick="calculateResult">Calculate</button>
+<p>hasil: @hasil</p>
+
+@code{
+    private double number1 = 0;
+    private double number2 = 0;
+    private string op = "+";
+    private double hasil = 0;
+
+    private void calculateResult()
+    {
+        switch (op)
+        {
+            case "+":
+                hasil = number1 + number2;
+                break;
+
+            case "-":
+                hasil = number1 - number2;
+                break;
+
+            case "*":
+                hasil = number1 * number2;
+                break;
+
+            case "/":
+                if (number2 != 0)
+                {
+                    hasil = number2 / number1;
+
+                }
+                else
+                {
+                    hasil = double.NaN;
+                }
+                break;
+
+            default:
+                hasil = 0;
+                break;
+
+        }
+    }
+}

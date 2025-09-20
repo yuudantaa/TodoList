@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\materi kuliah\\MobileMaui\\BuatTodoList\\BuatTodoList\\BuatTodoList.Shared\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\BuatTodoList.Shared.bundle.scp.css",
+      "PackagePath": "staticwebassets\\BuatTodoList.Shared.xuimi8g6n5.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\materi kuliah\\MobileMaui\\BuatTodoList\\BuatTodoList\\BuatTodoList.Shared\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "D:\\materi kuliah\\MobileMaui\\BuatTodoList\\BuatTodoList\\BuatTodoList.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\materi kuliah\\MobileMaui\\BuatTodoList\\BuatTodoList\\BuatTodoList.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\materi kuliah\\MobileMaui\\BuatTodoList\\BuatTodoList\\BuatTodoList.Shared\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.BuatTodoList.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.BuatTodoList.Shared.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.BuatTodoList.Shared.props",
+      "PackagePath": "build\\BuatTodoList.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.BuatTodoList.Shared.props",
+      "PackagePath": "buildMultiTargeting\\BuatTodoList.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.BuatTodoList.Shared.props",
+      "PackagePath": "buildTransitive\\BuatTodoList.Shared.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
